@@ -1,7 +1,7 @@
 {
  "name": "Meow-PDF",
- "version": "v1.3.4",
- "date": "2026.11.26",
+ "version": "v1.3.5",
+ "date": "2026.12.04",
  "site": "https://www.meow-pdf.com/",
  "download": {
   "win": "https://www.meow-pdf.com/download/windows",
@@ -10,6 +10,72 @@
   "page": "https://www.meow-pdf.com/apps"
  },
  "history": [
+  {
+   "v": "v1.3.5",
+   "d": "2026.12.04",
+   "items": {
+    "ko": [
+     "탭 묶음 — Ctrl · Shift로 탭 여러 개를 고른 뒤 우클릭 › ‘고른 탭 묶기’로 하나의 폴더 탭에 모아요 (누르면 접고 펼치기 · 이름 · 색 · 묶음 풀기 · 묶음 닫기)",
+     "묶음 저장 — 폴더 탭 우클릭 › ‘묶음 저장’으로 묶음 단위를 기억해 메인 화면 › 저장한 탭 묶음에서 한 번에 열기, ‘프로그램을 열 때 이 묶음 열기’를 켜면 시작할 때 자동으로 (파일이 서로 다른 폴더에 있어도 돼요)",
+     "논리 게이트를 선으로 이은 채 옮기면 옮기는 동안 계속 길을 다시 찾아 이어요 — 다른 게이트를 피해 돌아가고, 직선 · 화살표 · 다른 게이트 선 위에 붙인 선도 따라와요",
+     "이미 그린 논리 게이트의 종류만 바꾸기 — 게이트를 고르면 옵션바에서 AND · OR · NOT · XOR · NAND · NOR로 바로 전환 (이어 둔 선은 그대로)",
+     "논리 게이트 입출력 선이 몸통 안으로 살짝 파고들던 문제 수정 · NOT 동그라미는 게이트를 늘려도 늘 정원",
+     "게이트 왼쪽 입력을 오른쪽에 있는 게이트와 이으면 더 바깥으로 나가 넉넉히 돌아 들어가요",
+     "게이트 선 끝을 끌 때 Shift를 누르면 일직선 — 끄는 동안 안내 문구도 보여요",
+     "표 내용 편집을 네이버 블로그 표처럼 — 칸을 끌어 여러 칸 고르기 · 열 · 행 경계를 끌어 너비 · 높이 조절 · 행 · 열 넣기 / 지우기, 글꼴 · 크기 · 굵게 · 기울임 · 글자색 · 칸 배경색 · 정렬은 고른 칸에만",
+     "텍스트의 자간 · 줄간격을 한 번에 기본값으로 되돌리는 ‘간격 초기화’ 단추",
+     "렌즈로 글자를 인식하는 동안 진행률(%) 표시",
+     "우클릭 메뉴의 붙여넣기를 ‘기존 서식 그대로 붙여넣기’와 ‘그림으로 붙여넣기’로 나눴어요 (Ctrl+V는 기존 서식 그대로)",
+     "왼쪽 페이지 패널을 좁히면 아래 단추가 아이콘만 한 줄로 · 설정 창도 좁은 창에서 왼쪽 목록을 아이콘으로",
+     "PC 화면에서 창이 좁아지면 헤더가 가려지지 않게 — 시계 · 실행 취소 / 다시 실행 · 페이지 수처럼 덜 중요한 것부터 차례로 숨겨요"
+    ],
+    "en": [
+     "Tab groups — select several tabs with Ctrl · Shift, then right-click › ‘Group selected tabs’ to gather them into one folder tab (click to collapse/expand · name · color · ungroup · close group)",
+     "Save groups — right-click a folder tab › ‘Save group’ to remember it and reopen all at once from Home › Saved tab groups; turn on ‘Open this group at startup’ to open it automatically (files can be in different folders)",
+     "Moving a wired logic gate keeps re-routing the wire while you drag — it detours around other gates, and wires attached to lines, arrows or other gate wires follow too",
+     "Change only the type of a placed logic gate — select it and switch between AND · OR · NOT · XOR · NAND · NOR in the option bar (connected wires stay)",
+     "Fixed logic gate input/output lines poking slightly into the body · the NOT bubble always stays a perfect circle, even when the gate is stretched",
+     "Connecting a gate's left input to a gate on its right now routes further out and turns around with more room",
+     "Hold Shift while dragging a gate wire end for a straight line — a hint is shown while dragging",
+     "Table editing reworked like a blog editor — drag across cells to select several · drag column/row borders to resize · insert/delete rows and columns; font, size, bold, italic, text color, cell background and alignment apply only to the selected cells",
+     "‘Reset spacing’ button that restores a text's letter spacing and line spacing to the defaults in one click",
+     "Lens shows progress (%) while recognizing text",
+     "The right-click Paste is now split into ‘Paste keeping formatting’ and ‘Paste as picture’ (Ctrl+V keeps formatting)",
+     "When the left page panel is narrow, its bottom buttons become a single row of icons · the Settings window also shows its left list as icons in narrow windows",
+     "On the PC layout the header no longer gets cut off in narrow windows — less important items like the clock, undo/redo and page count are hidden first"
+    ],
+    "ja": [
+     "タブグループ — Ctrl・Shiftで複数のタブを選び、右クリック ›「選んだタブをまとめる」で1つのフォルダタブにまとめます（クリックで折りたたみ・展開 · 名前 · 色 · グループ解除 · グループを閉じる）",
+     "グループの保存 — フォルダタブを右クリック ›「グループを保存」で記憶し、メイン画面 › 保存したタブグループから一度に開けます。「起動時にこのグループを開く」をオンにすると自動で開きます（ファイルが別々のフォルダにあっても大丈夫）",
+     "線でつないだ論理ゲートを動かすと、動かしている間ずっと経路を引き直します — 他のゲートを避けて回り込み、直線・矢印・他のゲートの線に付けた線もついてきます",
+     "配置済みの論理ゲートの種類だけを変更 — ゲートを選ぶとオプションバーで AND · OR · NOT · XOR · NAND · NOR を切り替え（つないだ線はそのまま）",
+     "論理ゲートの入出力線が本体に少し食い込む問題を修正 · NOTの丸はゲートを伸ばしても常に正円",
+     "ゲートの左の入力を右側のゲートとつなぐと、より外側に出て余裕をもって回り込みます",
+     "ゲートの線の端をドラッグ中にShiftを押すと一直線 — ドラッグ中に案内も表示",
+     "表の編集をブログエディタのように一新 — セルをドラッグして複数選択 · 列・行の境界をドラッグして幅・高さを調整 · 行・列の挿入/削除、フォント・サイズ・太字・斜体・文字色・セルの背景色・配置は選んだセルだけに適用",
+     "テキストの字間・行間を一度で既定値に戻す「間隔をリセット」ボタン",
+     "レンズで文字を認識している間、進捗(%)を表示",
+     "右クリックメニューの貼り付けを「書式をそのまま貼り付け」と「図として貼り付け」に分けました（Ctrl+Vは書式をそのまま）",
+     "左のページパネルを狭くすると下のボタンがアイコンだけの1列に · 設定ウィンドウも狭い画面では左のリストをアイコン表示",
+     "PC画面でウィンドウが狭くなってもヘッダーが隠れないように — 時計・元に戻す/やり直し・ページ数など重要度の低いものから順に隠します"
+    ],
+    "zh": [
+     "标签组 — 用 Ctrl · Shift 选中多个标签后右键 ›“将所选标签分组”，合并为一个文件夹标签（点击折叠/展开 · 名称 · 颜色 · 取消分组 · 关闭分组）",
+     "保存分组 — 右键文件夹标签 ›“保存分组”即可记住，在主界面 › 已保存的标签组中一次打开；开启“启动时打开此分组”后会自动打开（文件可位于不同文件夹）",
+     "移动已连线的逻辑门时，拖动过程中会持续重新布线 — 绕开其他逻辑门，连接在直线 · 箭头 · 其他逻辑门连线上的线也会跟随",
+     "只更改已放置逻辑门的类型 — 选中后在选项栏中切换 AND · OR · NOT · XOR · NAND · NOR（已连接的线保持不变）",
+     "修复逻辑门输入/输出线稍微伸入门体的问题 · NOT 圆圈在拉伸逻辑门时也始终保持正圆",
+     "将逻辑门左侧输入连接到右侧的逻辑门时，连线会向外多走一段再宽松地绕回",
+     "拖动逻辑门连线端点时按住 Shift 可画直线 — 拖动时会显示提示",
+     "表格编辑改版为博客编辑器风格 — 拖动选择多个单元格 · 拖动列/行边界调整宽高 · 插入/删除行列；字体、字号、粗体、斜体、文字颜色、单元格背景和对齐仅应用于所选单元格",
+     "一键将文字的字距 · 行距恢复为默认值的“重置间距”按钮",
+     "镜头识别文字时显示进度（%）",
+     "右键菜单的粘贴拆分为“保留原格式粘贴”和“粘贴为图片”（Ctrl+V 为保留原格式）",
+     "左侧页面面板变窄时，底部按钮变为一行图标 · 设置窗口在窄窗口中左侧列表也只显示图标",
+     "PC 界面中窗口变窄时标题栏不再被遮挡 — 时钟、撤销/重做、页数等次要项目会依次隐藏"
+    ]
+   }
+  },
   {
    "v": "v1.3.4",
    "d": "2026.11.26",
@@ -473,60 +539,6 @@
      "介绍页新增手机应用安装 — Android 可直接安装，iPhone · iPad 提供添加到主屏幕的方法说明",
      "设置中新增“电脑遥控器” — 显示本设备和使用同一账号连接的设备（电脑 · 手机 · 演示中 · 页码），点击“打开遥控模式”即使没有电脑也能打开遥控器界面进行测试",
      "把介绍网站拆分为多个页面 — 产品 · 使用方法 · 下载 · 动态下拉菜单（含最新更新卡片），以及主要功能 · 使用方法 · 下载 · 价格 · 常见问题 · 更新动态页面"
-    ]
-   }
-  },
-  {
-   "v": "v1.2.2",
-   "d": "2026.11.13",
-   "items": {
-    "ko": [
-     "탭 여러 개 고르기 — Ctrl+클릭으로 하나씩 · Shift+클릭으로 범위를 골라, 우클릭 › ‘고른 탭 병합’으로 순서를 정해 새 탭 하나로 합치기 (원래 탭은 그대로)",
-     "페이지 패널 아래쪽 배치 추가 — 설정 › 화면 배치 › 페이지 패널 위치에서 ‘아래쪽’을 고르면 썸네일이 문서 아래에 가로로 늘어서고, 경계를 끌어 높이 조절",
-     "설정 › 테마 · 글자 › UI 글자 크기 추가 — 작게 · 보통 · 조금 크게 · 크게 · 아주 크게 (문서 글자는 그대로)",
-     "이미지 · 도형 자르기 — 옵션바의 자르기 아이콘으로 손잡이를 끌어 자르고(Shift: 비율 유지), ‘도형으로 자르기’로 원 · 둥근 사각형 · 삼각형 · 마름모 · 육각형 · 별 · 하트 · 말풍선 모양으로 자르기",
-     "야외 · 하늘 배경 테마(여름 휴양지 · 놀이동산 · 동화 · 안개 온천 · 밤의 수영장 · 안개 숲 · 겨울)에 시간대 옵션 — 테마 스토어의 사용 중 카드 또는 설정에서 낮 · 노을 · 밤 고르기",
-     "무료 테마 ‘겨울’ 추가 — 눈 덮인 언덕과 소나무, 맑은 겨울 하늘에 조용히 눈이 내리는 깔끔한 화면 (눈 내리기 끄기 가능)",
-     "상단 헤더 정돈 — 버튼을 살짝 작게, 묶음 사이에 구분선을 넣어 한눈에 보기 쉽게",
-     "설정 창을 화면 배치 · 테마 · 글자 · 편집 · 저장으로 나누고, 항목을 주제별 묶음 상자로 정리",
-     "PPTX 애니메이션 가져오기 개선 — 한 개체에 나타내기 · 끝내기가 여러 번 겹친 깜빡임 연출, 그룹 · 글자 있는 도형이 흩어지지 않고 한 덩어리로 움직이도록, 슬라이드 소리(효과음) 재생, 화면 전환(페이드 · 밀어내기 · 닦아내기 · 확대 · 플래시 등) 그대로 가져오기",
-     "그룹으로 묶은 개체에 애니메이션을 넣으면 효과 하나로 함께 움직임"
-    ],
-    "en": [
-     "Select multiple tabs — Ctrl+click one by one or Shift+click a range, then right-click › ‘Merge selected tabs’ to set the order and combine them into one new tab (the original tabs stay)",
-     "Page panel can now sit at the bottom — choose ‘Bottom’ in Settings › Layout › Page panel position to line thumbnails up horizontally under the document; drag the edge to change its height",
-     "Added Settings › Theme · Text › UI text size — Small · Normal · Slightly larger · Large · Extra large (document text is unchanged)",
-     "Crop images and shapes — use the crop icon in the options bar and drag the handles (Shift: keep ratio), or ‘Crop to shape’ for circle · rounded rectangle · triangle · diamond · hexagon · star · heart · speech bubble",
-     "Time-of-day option for outdoor/sky themes (Summer Resort · Theme Park · Fairy Tale · Misty Hot Spring · Night Pool · Misty Forest · Winter) — pick Day · Sunset · Night on the in-use card in the Theme Store or in Settings",
-     "New free theme ‘Winter’ — snowy hills and pine trees with snow falling quietly from a clear winter sky (snowfall can be turned off)",
-     "Tidied the top header — slightly smaller buttons with dividers between groups so it's easier to scan",
-     "Split Settings into Layout · Theme · Text · Editing · Saving, with items grouped into boxes by topic",
-     "Better PPTX animation import — flicker effects with many overlapping entrances/exits on one object, groups and shapes with text now move as one piece instead of falling apart, slide sounds (sound effects) play, and slide transitions (fade · push · wipe · zoom · flash, etc.) carry over",
-     "Adding an animation to grouped objects now moves them together as one effect"
-    ],
-    "ja": [
-     "複数タブの選択 — Ctrl+クリックで一つずつ、Shift+クリックで範囲を選び、右クリック › 「選んだタブを結合」で順番を決めて一つの新しいタブにまとめる（元のタブはそのまま）",
-     "ページパネルを下に配置できるように — 設定 › 画面配置 › ページパネルの位置で「下」を選ぶと、サムネイルが文書の下に横並びになり、境界をドラッグして高さを調整",
-     "設定 › テーマ・文字 › UIの文字サイズを追加 — 小さく・標準・少し大きく・大きく・とても大きく（文書の文字はそのまま）",
-     "画像・図形のトリミング — オプションバーのトリミングアイコンでハンドルをドラッグして切り取り（Shift: 比率を維持）、「図形に合わせてトリミング」で円・角丸四角形・三角形・ひし形・六角形・星・ハート・吹き出しの形に",
-     "屋外・空の背景のテーマ（夏のリゾート・遊園地・童話・霧の温泉・夜のプール・霧の森・冬）に時間帯オプション — テーマストアの使用中カードまたは設定で昼・夕焼け・夜を選択",
-     "無料テーマ「冬」を追加 — 雪の丘と松の木、澄んだ冬空から静かに雪が降るすっきりした画面（雪はオフにできます）",
-     "上部ヘッダーを整理 — ボタンを少し小さくし、グループの間に区切り線を入れて見やすく",
-     "設定を画面配置・テーマ・文字・編集・保存に分け、項目をテーマごとのボックスにまとめました",
-     "PPTXアニメーションの読み込みを改善 — 一つのオブジェクトに開始・終了が何度も重なる点滅演出、グループや文字入り図形がばらけず一つにまとまって動くように、スライドのサウンド（効果音）の再生、画面切り替え（フェード・プッシュ・ワイプ・ズーム・フラッシュなど）をそのまま読み込み",
-     "グループ化したオブジェクトにアニメーションを付けると、一つの効果としてまとめて動きます"
-    ],
-    "zh": [
-     "可选择多个标签页 — Ctrl+单击逐个选择、Shift+单击选择范围，右键 › “合并所选标签页”即可设定顺序合并为一个新标签页（原标签页保留）",
-     "页面面板可放在底部 — 在 设置 › 布局 › 页面面板位置 中选择“底部”，缩略图会横向排列在文档下方，拖动边界可调整高度",
-     "新增 设置 › 主题 · 文字 › 界面文字大小 — 小 · 标准 · 稍大 · 大 · 特大（文档文字不变）",
-     "裁剪图片和形状 — 用选项栏的裁剪图标拖动控制点裁剪（Shift：保持比例），或用“裁剪为形状”裁成圆形 · 圆角矩形 · 三角形 · 菱形 · 六边形 · 星形 · 心形 · 对话框形状",
-     "户外 · 天空背景主题（夏日度假地 · 游乐园 · 童话 · 雾中温泉 · 夜晚泳池 · 雾之森 · 冬天）新增时段选项 — 在主题商店的使用中卡片或设置中选择白天 · 晚霞 · 夜晚",
-     "新增免费主题“冬天” — 积雪的山丘和松树，晴朗冬空中静静飘雪的简洁界面（可关闭下雪）",
-     "整理顶部标题栏 — 按钮略微缩小，并在各组之间加入分隔线，更易浏览",
-     "将设置拆分为 布局 · 主题 · 文字 · 编辑 · 保存，并按主题将项目分组到框中",
-     "改进 PPTX 动画导入 — 同一对象多次叠加的进入 · 退出闪烁效果、组合和带文字的形状整体移动不再散开、播放幻灯片声音（音效）、原样导入切换效果（淡入 · 推入 · 擦除 · 缩放 · 闪光等）",
-     "给组合对象添加动画时，作为一个效果整体移动"
     ]
    }
   }
