@@ -1,7 +1,7 @@
 {
  "name": "Meow-PDF",
- "version": "v1.3.5",
- "date": "2026.12.04",
+ "version": "v1.3.6",
+ "date": "2026.12.08",
  "site": "https://www.meow-pdf.com/",
  "download": {
   "win": "https://www.meow-pdf.com/download/windows",
@@ -10,6 +10,68 @@
   "page": "https://www.meow-pdf.com/apps"
  },
  "history": [
+  {
+   "v": "v1.3.6",
+   "d": "2026.12.08",
+   "items": {
+    "ko": [
+     "패널 배경 투명하게 — 설정 › 테마 · 글자에서 위쪽 막대 · 문서 탭 줄 · 도구 모음 · 옵션 막대 · 페이지 패널 · 오른쪽 패널 · 확대 막대 · 문서 작업 화면을 골라 테마 배경이 비쳐 보이게 (투명도 · 뒤 배경 흐리게)",
+     "탭 줄 오른쪽 + 로 연 메인 화면 탭은 늘 맨 오른쪽 끝에 생겨요",
+     "메인 화면 버튼 배치 정돈 — 네 버튼을 같은 폭의 카드(아이콘 칩 · 이름 · 한 줄 설명)로, 최근에 연 파일 · 저장한 탭 묶음은 한 상자에 좌우로 나눠, 창이 좁으면 2열로",
+     "탭 묶음 폴더를 누르면 크롬처럼 안의 탭 목록이 드롭다운으로 펼쳐져요 — 고른 탭만 폴더 탭 오른쪽에 살짝 보여요 (탭 닫기 · 모두 펼쳐 보기 · 묶음 설정)",
+     "새로 만든 탭 묶음은 기본으로 색 없이 · 접힌 상태로 — 묶음 색에 ‘색 없음’ 추가",
+     "지난 탭 다시 열기 — 프로그램을 닫을 때 열려 있던 탭과 탭 묶음(이름 · 색 · 접힘 · 보던 탭)을 다음에 열 때 그대로 다시 열어요 (설정 › 편집 · 저장에서 끄기)",
+     "여러 파일을 끌어 놓거나 함께 열어 새 탭으로 열 때 탭 순서를 먼저 정하는 창 — 끌기 · ▲▼로 순서 바꾸기, ‘열고 나서 한 묶음으로 묶기’도",
+     "새 테마 ‘엔진’ — 게임 엔진 편집기처럼 차분한 회색 패널 · 짙은 위쪽 막대 · 파란 선택 표시 · 격자가 깔린 작업 화면",
+     "렌즈 글자 고르기를 구글 렌즈처럼 — 글자 하나 단위로 끌어 고르기 · 두 번 누르면 낱말 · 세 번 누르면 줄, 고른 글자는 줄마다 이어진 띠로 표시하고 우클릭 메뉴로 복사 · 줄 전체 · 모두 고르기 · 번역 · 검색",
+     "PDF에 있는 글자를 누르거나 두 번 눌러 고칠 때 줄 단위로 — 글꼴 · 색이 바뀌는 조각도 한 줄로 합치고, 원래 글자 크기 · 폭에 맞춰 고치는 글자가 커져서 옆 글자를 가리던 문제 수정",
+     "커스텀 테마 배경에 움직이는 GIF — 올린 GIF가 배경에서 그대로 움직여요 (30MB까지)",
+     "PDF · 이미지 여러 개를 ‘새 탭으로 열기’ 했을 때 최근 파일 · 탭 묶음 저장에 원래 파일 자리가 빠지던 문제 · 탭에 마우스를 올려도 파일 이름이 안 뜨던 문제 수정"
+    ],
+    "en": [
+     "Transparent panel backgrounds — in Settings › Theme · Text, pick the top bar, tab bar, toolbar, option bar, page panel, right panel, zoom bar or workspace to let the theme background show through (opacity · blur behind)",
+     "The home tab opened with + on the tab bar now always appears at the far right",
+     "Tidier home screen — the four buttons are now equal cards (icon chip · name · one-line description), recent files and saved tab groups sit side by side in one box, and it switches to two columns in narrow windows",
+     "Click a tab group folder to open a Chrome-style dropdown of its tabs — only the tab you pick peeks out to the right of the folder (close tabs · expand all · group settings)",
+     "New tab groups start with no color and collapsed — added ‘No color’ to group colors",
+     "Reopen last tabs — tabs and tab groups (name · color · collapsed · current tab) open when you closed the app come back next time (turn off in Settings › Edit · Save)",
+     "When opening several files as new tabs (drag & drop or multi-select), a window lets you set the tab order first — drag or ▲▼, plus ‘Group them after opening’",
+     "New theme ‘Engine’ — calm gray panels, a dark top bar, blue selection and a grid workspace like a game engine editor",
+     "Lens text selection works like Google Lens — drag to select down to single characters · double-click for a word · triple-click for a line; selections show as continuous line bands, with a right-click menu to copy · select line · select all · translate · search",
+     "Clicking or double-clicking existing PDF text now works line by line — pieces with different fonts or colors join into one line, and the edited text matches the original size and width instead of growing and covering nearby text",
+     "Animated GIFs for custom theme backgrounds — uploaded GIFs keep moving in the background (up to 30MB)",
+     "Fixed: opening several PDFs or images as new tabs left them out of recent files and saved tab groups · hovering a tab didn't show its file name"
+    ],
+    "ja": [
+     "パネル背景を透明に — 設定 › テーマ・文字で上部バー・タブ列・ツールバー・オプションバー・ページパネル・右パネル・拡大バー・作業画面を選んでテーマ背景を透かせます（透明度・背景をぼかす）",
+     "タブ列右の + で開くメイン画面タブは常に一番右に作られます",
+     "メイン画面のボタン配置を整理 — 4つのボタンを同じ幅のカード（アイコン・名前・一行説明）に、最近開いたファイル・保存したタブグループを1つの枠に左右に並べ、狭いウィンドウでは2列に",
+     "タブグループのフォルダーを押すとChromeのように中のタブ一覧がドロップダウンで開きます — 選んだタブだけがフォルダーの右に少し表示されます（タブを閉じる・すべて展開・グループ設定）",
+     "新しいタブグループは色なし・折りたたんだ状態で始まります — グループの色に「色なし」を追加",
+     "前回のタブを再び開く — アプリを閉じたときに開いていたタブとタブグループ（名前・色・折りたたみ・表示中のタブ）を次回そのまま開きます（設定 › 編集・保存でオフ）",
+     "複数のファイルをドロップ・同時に開いて新しいタブで開くとき、先にタブの順番を決める画面 — ドラッグ・▲▼で並べ替え、「開いた後に1つのグループにまとめる」も",
+     "新テーマ「エンジン」 — ゲームエンジンのエディターのような落ち着いたグレーのパネル・濃い上部バー・青い選択表示・グリッドの作業画面",
+     "レンズの文字選択をGoogleレンズのように — 1文字単位でドラッグ選択・ダブルクリックで単語・トリプルクリックで行、選択は行ごとにつながった帯で表示し、右クリックメニューでコピー・行全体・すべて選択・翻訳・検索",
+     "PDFの既存の文字をクリック・ダブルクリックして直すときは行単位に — フォントや色が変わる部分も1行にまとめ、元の文字の大きさ・幅に合わせて、編集中の文字が大きくなり隣の文字を隠していた問題を修正",
+     "カスタムテーマの背景に動くGIF — アップロードしたGIFが背景でそのまま動きます（30MBまで）",
+     "複数のPDF・画像を「新しいタブで開く」と最近のファイル・タブグループ保存から元の場所が抜けていた問題、タブにマウスを乗せてもファイル名が出なかった問題を修正"
+    ],
+    "zh": [
+     "面板背景透明 — 在 设置 › 主题 · 文字 中选择顶栏 · 标签栏 · 工具栏 · 选项栏 · 页面面板 · 右侧面板 · 缩放栏 · 工作区，让主题背景透出（透明度 · 背景模糊）",
+     "用标签栏右侧 + 打开的主页标签始终出现在最右端",
+     "整理主页按钮布局 — 四个按钮改为等宽卡片（图标 · 名称 · 一行说明），最近打开的文件和已保存的标签组左右并排在一个框中，窗口较窄时改为两列",
+     "点击标签组文件夹会像 Chrome 一样下拉显示其中的标签 — 只有选中的标签会显示在文件夹右侧（关闭标签 · 全部展开 · 组设置）",
+     "新建的标签组默认无颜色并折叠 — 组颜色新增“无颜色”",
+     "重新打开上次的标签 — 关闭程序时打开的标签和标签组（名称 · 颜色 · 折叠 · 当前标签）会在下次启动时恢复（可在 设置 › 编辑 · 保存 中关闭）",
+     "拖放或同时打开多个文件为新标签时，会先弹出排列标签顺序的窗口 — 可拖动或用 ▲▼ 调整，也可“打开后归为一组”",
+     "新主题“引擎” — 像游戏引擎编辑器一样的沉稳灰色面板 · 深色顶栏 · 蓝色选中 · 网格工作区",
+     "镜头文字选择像 Google 智能镜头一样 — 可按单个字符拖动选择 · 双击选词 · 三击选行，选中内容以连续的行带显示，右键菜单可复制 · 选整行 · 全选 · 翻译 · 搜索",
+     "点击或双击 PDF 中已有文字编辑时改为按行 — 字体或颜色不同的片段也合并为一行，并按原文字大小和宽度匹配，修复编辑文字变大遮住旁边文字的问题",
+     "自定义主题背景支持动态 GIF — 上传的 GIF 会在背景中保持播放（最大 30MB）",
+     "修复：将多个 PDF 或图片“作为新标签打开”时未记录到最近文件和已保存标签组 · 鼠标悬停标签不显示文件名"
+    ]
+   }
+  },
   {
    "v": "v1.3.5",
    "d": "2026.12.04",
@@ -501,44 +563,6 @@
      "支持演示遥控器（蓝牙翻页笔）按键 — 用 PageUp · PageDown · 方向键翻页，F5（从第一页） · Shift+F5（从当前页）开始演示，B · . 黑屏，W · , 白屏（按任意键返回）",
      "演示工具栏新增选择工具（默认） — 使用选择工具时点击画面播放下一个动画 · 切换到下一张幻灯片，演示中创建文字 · 形状后自动回到选择工具",
      "冬季（12 · 1 · 2 月）首次运行时默认主题为“冬季” — 若已自己选择主题则保持不变"
-    ]
-   }
-  },
-  {
-   "v": "v1.2.3",
-   "d": "2026.11.13",
-   "items": {
-    "ko": [
-     "모바일 리모컨 추가 — 같은 계정으로 PC와 휴대폰에 함께 로그인하면 휴대폰(세로로 긴 화면)에서 ‘PC 리모컨’으로 전환해 큰 이전 · 다음 버튼으로 PC 발표 넘기기",
-     "리모컨 화면에 PC의 지금 페이지를 보여 주고, 누르고 있는 자리를 PC 화면에 연한 레이저로 실시간 표시 · 리모컨에서 발표 시작 · 끝내기",
-     "휴대폰 홈 화면에 설치한 앱에서도 새 버전이 나오면 알림 — ‘업데이트’를 누르면 새 버전으로 다시 열림",
-     "소개 페이지에 모바일 앱 설치 추가 — Android는 바로 설치, iPhone · iPad는 홈 화면에 추가하는 방법 안내",
-     "설정에 ‘PC 리모컨’ 추가 — 이 기기와 같은 계정으로 접속한 기기(PC · 휴대폰 · 발표 중 · 페이지)를 보여 주고, ‘리모컨 모드 열기’로 PC가 없어도 리모컨 화면을 열어 테스트",
-     "소개 페이지를 여러 페이지로 나눔 — 제품 · 사용법 · 다운로드 · 소식 펼침 메뉴(최신 업데이트 카드 포함), 주요 기능 · 사용법 · 다운로드 · 요금 · 자주 묻는 질문 · 업데이트 소식 페이지"
-    ],
-    "en": [
-     "Added a mobile remote — sign in to the same account on a PC and a phone, then switch the phone (a tall screen) to ‘PC remote’ and flip through the PC presentation with large Previous · Next buttons",
-     "The remote shows the PC's current page, and the spot you're pressing appears on the PC screen as a soft laser in real time · start and end the presentation from the remote",
-     "The app installed on a phone's home screen now also notifies you of new versions — tap ‘Update’ to reopen in the new version",
-     "Added mobile app install to the intro page — install directly on Android, with a guide for adding to the home screen on iPhone · iPad",
-     "Added ‘PC remote’ to Settings — shows this device and the devices signed in with the same account (PC · phone · presenting · page), and ‘Open remote mode’ opens the remote screen for testing even without a PC",
-     "Split the intro site into several pages — Product · Guide · Download · News drop-down menus (with latest update cards), plus Features · Guide · Download · Pricing · FAQ · Updates pages"
-    ],
-    "ja": [
-     "モバイルリモコンを追加 — PCとスマホに同じアカウントでログインすると、スマホ（縦長の画面）で「PCリモコン」に切り替え、大きな前へ · 次へボタンでPCの発表を進める",
-     "リモコン画面にPCの現在のページを表示し、押している場所をPC画面に淡いレーザーでリアルタイム表示 · リモコンから発表の開始 · 終了",
-     "スマホのホーム画面にインストールしたアプリでも新しいバージョンを通知 — 「アップデート」を押すと新しいバージョンで開き直す",
-     "紹介ページにモバイルアプリのインストールを追加 — Androidはそのままインストール、iPhone · iPadはホーム画面に追加する方法を案内",
-     "設定に「PCリモコン」を追加 — この端末と同じアカウントで接続している端末（PC · スマホ · 発表中 · ページ）を表示し、「リモコンモードを開く」でPCがなくてもリモコン画面を開いてテスト",
-     "紹介ページを複数のページに分割 — 製品 · 使い方 · ダウンロード · お知らせのドロップダウンメニュー（最新アップデートカード付き）と、主な機能 · 使い方 · ダウンロード · 料金 · よくある質問 · アップデート情報ページ"
-    ],
-    "zh": [
-     "新增手机遥控器 — 在电脑和手机上登录同一账号后，手机（竖长屏幕）可切换为“电脑遥控器”，用大号的上一页 · 下一页按钮翻动电脑上的演示",
-     "遥控器画面显示电脑当前页面，按住的位置会以淡淡的激光点实时显示在电脑屏幕上 · 可在遥控器上开始 · 结束演示",
-     "安装到手机主屏幕的应用也会提示新版本 — 点击“更新”即以新版本重新打开",
-     "介绍页新增手机应用安装 — Android 可直接安装，iPhone · iPad 提供添加到主屏幕的方法说明",
-     "设置中新增“电脑遥控器” — 显示本设备和使用同一账号连接的设备（电脑 · 手机 · 演示中 · 页码），点击“打开遥控模式”即使没有电脑也能打开遥控器界面进行测试",
-     "把介绍网站拆分为多个页面 — 产品 · 使用方法 · 下载 · 动态下拉菜单（含最新更新卡片），以及主要功能 · 使用方法 · 下载 · 价格 · 常见问题 · 更新动态页面"
     ]
    }
   }
