@@ -57,6 +57,21 @@ ipcMain.handle('meow:show-in-folder', async (e, p) => {
   try { if (!fs.existsSync(p)) { const d = path.dirname(p); if (fs.existsSync(d)) { await shell.openPath(d); return 'dir'; } return false; } shell.showItemInFolder(p); return true; } catch (er) { return false; }
 });
 ipcMain.handle('meow:paths-exist', async (e, list) => (Array.isArray(list) ? list.slice(0, 200) : []).map(p => { try { return fs.statSync(String(p)).isFile(); } catch (er) { return false; } }));
+/* v1.3.7 캡처 저장 위치: 폴더 고르기 · 고른 폴더에 바로 저장 (같은 이름이 있으면 뒤에 (2) (3) …) */
+ipcMain.handle('meow:pick-dir', async (e, cur) => {
+  const w = BrowserWindow.fromWebContents(e.sender) || mainWin;
+  const r = await dialog.showOpenDialog(w, { title: '캡처를 저장할 폴더', defaultPath: cur && path.isAbsolute(String(cur)) ? String(cur) : app.getPath('pictures'), properties: ['openDirectory', 'createDirectory'] });
+  return r.canceled || !r.filePaths || !r.filePaths[0] ? '' : r.filePaths[0];
+});
+ipcMain.handle('meow:save-in-dir', async (e, dir, name, data) => {
+  dir = String(dir || ''); name = String(name || '').trim();
+  if (!dir || !path.isAbsolute(dir)) return { ok: false, err: 'dir' };
+  if (!name || /[\\/:*?"<>|\x00-\x1f]/.test(name) || name.length > 200 || !/\.(png|jpe?g|webp)$/i.test(name)) return { ok: false, err: 'name' };
+  try { if (!(await fs.promises.stat(dir)).isDirectory()) return { ok: false, err: 'dir' }; } catch (er) { return { ok: false, err: 'dir' }; }
+  const ext = path.extname(name), stem = name.slice(0, -ext.length); let to = path.join(dir, name);
+  for (let i = 2; i < 1000; i++) { try { await fs.promises.access(to); to = path.join(dir, `${stem} (${i})${ext}`); } catch (er) { break; } }
+  try { await fs.promises.writeFile(to, Buffer.from(data)); return { ok: true, path: to }; } catch (er) { return { ok: false, err: 'fail' }; }
+});
 /* v1.3.4 최근에 연 파일: 파일 이름 바꾸기 — 같은 폴더 안에서 이름만 바꿔요 (이미 같은 이름이 있으면 바꾸지 않아요) */
 ipcMain.handle('meow:rename-path', async (e, p, name) => {
   p = String(p || ''); name = String(name || '').trim();

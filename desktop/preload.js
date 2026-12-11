@@ -25,6 +25,11 @@ contextBridge.exposeInMainWorld('meowDesktop', {
     exists: list => ipcRenderer.invoke('meow:paths-exist', Array.isArray(list) ? list.map(String) : []),
     rename: (p, name) => ipcRenderer.invoke('meow:rename-path', String(p || ''), String(name || ''))   // v1.3.4
   },
+  capture: {   // v1.3.7 캡처 저장 위치
+    pickDir: cur => ipcRenderer.invoke('meow:pick-dir', String(cur || '')),
+    save: (dir, name, data) => ipcRenderer.invoke('meow:save-in-dir', String(dir || ''), String(name || ''), data),
+    reveal: p => ipcRenderer.invoke('meow:show-in-folder', String(p || ''))
+  },
   prefs: {   // v1.1.6 화면 설정(나만의 테마 · 배경 이미지) 보관
     get: () => ipcRenderer.invoke('meow:prefs-get'),
     set: (k, v) => ipcRenderer.invoke('meow:prefs-set', String(k || ''), v == null ? null : String(v))

@@ -1,7 +1,7 @@
 {
  "name": "Meow-PDF",
- "version": "v1.3.6",
- "date": "2026.12.08",
+ "version": "v1.3.7",
+ "date": "2026.12.11",
  "site": "https://www.meow-pdf.com/",
  "download": {
   "win": "https://www.meow-pdf.com/download/windows",
@@ -10,6 +10,68 @@
   "page": "https://www.meow-pdf.com/apps"
  },
  "history": [
+  {
+   "v": "v1.3.7",
+   "d": "2026.12.11",
+   "items": {
+    "ko": [
+     "페이지 패널 필터 추가 — 페이지 패널 위 깔때기 단추 · 북마크 목록 메뉴로 북마크한 페이지만 모아 보기",
+     "프로그램을 열 때 지난 탭을 다시 열지 고르는 창 추가 — 다시 열 파일 · 탭 묶음(폴더)을 골라 열거나 열지 않기, 설정 › 편집 · 저장에서 묻기 · 항상 열기 · 열지 않기 선택",
+     "같은 간격 안내선 추가 — 개체를 끌어 옮길 때 다른 개체 두 개와 간격이 같아지면 파워포인트처럼 화살표 선으로 표시하고 그 자리에 맞춤",
+     "엔진 테마 무료로 변경",
+     "PC에서 글자를 고르거나 고칠 때 오른쪽 위 지우기(×) 단추 제거 — Delete 키로 지우기",
+     "표 칸 크기 조절 방식 변경 — 오른쪽 · 아래 칸들은 크기 그대로 붙은 채 밀려남 (표 내용 편집 창에서 Alt를 누르면 예전처럼 옆 칸과 나누기)",
+     "표 글자색 · 칸 배경색 고르기를 옵션바와 같은 색 선택 창으로 변경 — 추천 · 기본 색 · 최근 사용 · 사용자 지정 · HEX 입력 · 스포이드",
+     "표 칸을 두 번 클릭하면 그 칸 하나만 선택 — 페이지의 표를 두 번 클릭하면 누른 칸이 선택된 채 편집 창 열림",
+     "표 내용 편집 창 크기 확대",
+     "논리 게이트 개선 — 선 색 기본 검은색 · 왼쪽 입력 수 1 ~ 8개 조절 · 옵션의 모양 변경은 누르면 고르기 창으로",
+     "캡처 저장 위치 설정 추가 — 설정 › 편집 · 저장에서 폴더를 정하면 저장 창 없이 그 폴더에 바로 저장",
+     "HWP · PPT 그림 불러오기 개선 — HWP · HWPX 그림도 함께 가져오기, EMF · WMF 그림 직접 그리기, 확장자가 틀린 그림도 내용으로 판별, PPT의 붙여 넣은 개체(OLE) 미리 보기 · 스마트아트 가져오기, 열 수 없는 그림(TIFF 등)은 빈칸 대신 자리 표시"
+    ],
+    "en": [
+     "Page panel filter — use the funnel button above the page panel or the bookmark list menu to show only bookmarked pages",
+     "New window for reopening last tabs at startup — pick which files and tab groups (folders) to reopen, or open none; choose Ask · Always open · Don't open in Settings › Edit · Save",
+     "Equal-spacing guides — while dragging an object, when its gap to two other objects becomes equal it shows arrow lines like PowerPoint and snaps into place",
+     "Engine theme is now free",
+     "On PC, the × delete button at the top right no longer appears when selecting or editing text — use the Delete key",
+     "Resizing table cells now pushes the cells to the right / below while keeping their sizes (hold Alt in the table editor to share space with the neighbor as before)",
+     "Table text and cell colors now use the same color picker as the option bar — suggested · basic colors · recent · custom · HEX · eyedropper",
+     "Double-click a table cell to select just that cell — double-clicking a table on the page opens the editor with that cell selected",
+     "Larger table editor window",
+     "Logic gate improvements — black lines by default · 1–8 inputs on the left · ‘Change shape’ in the options opens a picker window",
+     "Capture save folder setting — set a folder in Settings › Edit · Save to save captures there without a save dialog",
+     "Better HWP · PPT image import — images in HWP · HWPX are imported too, EMF · WMF pictures are drawn directly, images with wrong extensions are detected by content, PPT embedded objects (OLE) previews and SmartArt are imported, and unsupported images (TIFF etc.) show a placeholder instead of a blank"
+    ],
+    "ja": [
+     "ページパネルのフィルターを追加 — ページパネル上のじょうごボタン・ブックマーク一覧メニューでブックマークしたページだけを表示",
+     "起動時に前回のタブを開くか選ぶ画面を追加 — 開くファイル・タブグループ（フォルダー）を選んで開く、または開かない。設定 › 編集・保存で「確認する・常に開く・開かない」を選択",
+     "等間隔ガイドを追加 — オブジェクトをドラッグ中、他の2つのオブジェクトと間隔が等しくなるとPowerPointのように矢印線で表示してその位置に合わせる",
+     "エンジンテーマを無料に変更",
+     "PCでは文字を選択・編集するときの右上の削除（×）ボタンを削除 — Deleteキーで削除",
+     "表のセルのサイズ変更方法を変更 — 右・下のセルはサイズを保ったまま押し出される（表の編集画面でAltを押すと以前のように隣のセルと分け合う）",
+     "表の文字色・セルの背景色の選択をオプションバーと同じ色選択画面に変更 — おすすめ・基本の色・最近使用・ユーザー設定・HEX入力・スポイト",
+     "表のセルをダブルクリックするとそのセルだけを選択 — ページの表をダブルクリックすると押したセルが選択された状態で編集画面が開く",
+     "表の内容編集画面を拡大",
+     "論理ゲートを改善 — 線の色は既定で黒・左側の入力数を1〜8個で調整・オプションの「形の変更」は押すと選択画面で表示",
+     "キャプチャの保存先設定を追加 — 設定 › 編集・保存でフォルダーを決めると保存画面なしでそのフォルダーに直接保存",
+     "HWP・PPTの画像読み込みを改善 — HWP・HWPXの画像も一緒に読み込み、EMF・WMF画像を直接描画、拡張子が違う画像も内容で判別、PPTの貼り付けオブジェクト（OLE）のプレビュー・SmartArtも読み込み、開けない画像（TIFFなど）は空白の代わりにプレースホルダーを表示"
+    ],
+    "zh": [
+     "新增页面面板筛选 — 通过页面面板上方的漏斗按钮或书签列表菜单，只显示已加书签的页面",
+     "新增启动时选择是否重新打开上次标签的窗口 — 选择要重新打开的文件和标签组（文件夹），或不打开；可在 设置 › 编辑 · 保存 中选择 询问 · 总是打开 · 不打开",
+     "新增等间距参考线 — 拖动对象时，若与另外两个对象的间距相等，会像 PowerPoint 一样显示箭头线并自动对齐",
+     "引擎主题改为免费",
+     "在电脑上选择或编辑文字时，去掉右上角的删除（×）按钮 — 用 Delete 键删除",
+     "表格单元格调整方式变更 — 右侧和下方的单元格保持大小并紧贴着被推开（在表格编辑窗口按住 Alt 可像以前一样与相邻单元格分配）",
+     "表格文字颜色和单元格背景色改用与选项栏相同的颜色选择窗口 — 推荐 · 基本颜色 · 最近使用 · 自定义 · HEX 输入 · 吸管",
+     "双击表格单元格只选中该单元格 — 双击页面上的表格时，会在选中所点单元格的状态下打开编辑窗口",
+     "放大表格内容编辑窗口",
+     "逻辑门改进 — 线条默认黑色 · 左侧输入数量可调 1 ~ 8 个 · 选项中的“更改形状”点击后以选择窗口打开",
+     "新增截图保存位置设置 — 在 设置 › 编辑 · 保存 中指定文件夹后，无需保存对话框直接保存到该文件夹",
+     "改进 HWP · PPT 图片导入 — 同时导入 HWP · HWPX 中的图片，直接绘制 EMF · WMF 图片，按内容识别扩展名错误的图片，导入 PPT 的嵌入对象（OLE）预览和 SmartArt，无法打开的图片（TIFF 等）显示占位而不是空白"
+    ]
+   }
+  },
   {
    "v": "v1.3.6",
    "d": "2026.12.08",
@@ -513,56 +575,6 @@
      "遥控器密钥 — 在电脑的设置 › 电脑遥控器中生成 4 位数字密钥，未登录的手机输入密钥也能连接（仅登记首次连接的一部手机 · 可取消登记 · 关闭密钥）",
      "移动端主界面新增“连接遥控器” — 通过密钥连接或通过账号连接（同一账号下没有电脑时变灰）",
      "多任务主页的 9 个按钮外侧增加留白 · 按钮变小时图标和文字也随之缩小"
-    ]
-   }
-  },
-  {
-   "v": "v1.2.4",
-   "d": "2026.11.13",
-   "items": {
-    "ko": [
-     "페이지별 대본 추가 — 도구 모음의 ‘대본’ 또는 페이지 우클릭 › ‘대본 쓰기’로 대본 창을 열어 페이지마다 발표 대본 쓰기, 글자 수와 말하는 데 걸리는 시간(어림) 표시, 창 머리를 끌어 옮기기",
-     "대본 모아보기 — 모든 페이지의 대본을 한 창에서 보고 고치기, 복사 · TXT로 저장, 눌러서 그 페이지로 이동 (발표 ▾ 메뉴 · 대본 창에서 열기)",
-     "모바일 리모컨에 레이저 · 대본 모드 전환 — 대본 모드에서는 지금 페이지의 대본을 크게(글자 크기 조절) 보여 주고 다음 페이지 대본을 미리 보기",
-     "리모컨의 이전 · 다음 · 발표 버튼을 누르면 휴대폰 진동 (진동을 지원하는 기기)",
-     "PPTX를 가져오면 슬라이드 노트를 대본으로 불러오고, PPTX로 내보내면 대본을 슬라이드 노트로 저장",
-     "PDF로 저장할 때 사라지는 내용(대본 · 애니메이션 · 화면 전환 · 음성 · 페이지 그룹 · 레이어 · 페이지 이름 · 북마크 · 주석 · 작업 패널 노트)이 있으면 한 창에 모아 알려 주고 MPDF 저장을 권장 — 애니메이션 · 대본이 있으면 PPTX 내보내기도 함께 제안",
-     "발표 리모컨(블루투스 프레젠터) 키 지원 — PageUp · PageDown · 화살표로 넘기기, F5(첫 페이지부터) · Shift+F5(현재 페이지부터)로 발표 시작, B · . 화면 검게, W · , 화면 하얗게 (아무 키나 누르면 돌아옴)",
-     "발표 도구 막대에 선택 도구 추가(기본) — 선택 도구에서 화면을 누르면 다음 애니메이션 · 다음 슬라이드, 발표 중 텍스트 · 도형을 만들면 선택 도구로 돌아옴",
-     "겨울(12 · 1 · 2월)에 처음 실행하면 기본 테마를 ‘겨울’로 — 직접 고른 테마가 있으면 그대로"
-    ],
-    "en": [
-     "Added per-page scripts — open the script panel from ‘Script’ in the toolbar or right-click a page › ‘Write script’ to write a presentation script for each page, with a character count and estimated speaking time; drag the panel header to move it",
-     "Script overview — view and edit every page's script in one window, copy or save as TXT, and click to jump to that page (open from the Present ▾ menu or the script panel)",
-     "Mobile remote now switches between laser and script modes — script mode shows the current page's script in large text (adjustable size) and previews the next page's script",
-     "The phone vibrates when you tap Previous · Next · Present on the remote (on devices that support vibration)",
-     "Importing a PPTX brings in slide notes as scripts, and exporting to PPTX saves scripts as slide notes",
-     "When saving as PDF, anything that would be lost (scripts · animations · transitions · audio · page groups · layers · page names · bookmarks · page notes · work panel notes) is listed in one window and MPDF is recommended — with animations or scripts, PPTX export is offered too",
-     "Presentation remote (Bluetooth presenter) keys — flip with PageUp · PageDown · arrows, start with F5 (from the first page) · Shift+F5 (from the current page), B · . for a black screen, W · , for a white screen (any key returns)",
-     "Added a Select tool to the presentation toolbar (default) — with Select, clicking the screen plays the next animation or goes to the next slide, and creating text or a shape while presenting switches back to Select",
-     "On first run in winter (Dec · Jan · Feb) the default theme is ‘Winter’ — a theme you picked yourself stays as is"
-    ],
-    "ja": [
-     "ページごとの台本を追加 — ツールバーの「台本」またはページの右クリック › 「台本を書く」で台本ウィンドウを開き、ページごとに発表の台本を書く。文字数と話すのにかかる時間（目安）を表示、ウィンドウの上部をドラッグして移動",
-     "台本の一覧 — すべてのページの台本を一つのウィンドウで確認 · 編集、コピー · TXTで保存、押すとそのページへ移動（発表 ▾ メニュー · 台本ウィンドウから開く）",
-     "モバイルリモコンでレーザー · 台本モードを切り替え — 台本モードでは現在のページの台本を大きく（文字サイズ調整可）表示し、次のページの台本をプレビュー",
-     "リモコンの前へ · 次へ · 発表ボタンを押すとスマホが振動（振動に対応した端末）",
-     "PPTXを読み込むとスライドノートを台本として取り込み、PPTXに書き出すと台本をスライドノートとして保存",
-     "PDFで保存するとき失われる内容（台本 · アニメーション · 画面切り替え · 音声 · ページグループ · レイヤー · ページ名 · ブックマーク · 注釈 · 作業パネルのノート）があれば一つのウィンドウにまとめて知らせ、MPDF保存をおすすめ — アニメーション · 台本があればPPTX書き出しも提案",
-     "発表リモコン（Bluetoothプレゼンター）のキーに対応 — PageUp · PageDown · 矢印で進める、F5（最初のページから） · Shift+F5（現在のページから）で発表開始、B · . で画面を黒く、W · , で画面を白く（どのキーでも戻る）",
-     "発表ツールバーに選択ツールを追加（既定） — 選択ツールで画面を押すと次のアニメーション · 次のスライド、発表中にテキスト · 図形を作ると選択ツールに戻る",
-     "冬（12 · 1 · 2月）に初めて起動すると既定のテーマを「冬」に — 自分で選んだテーマがあればそのまま"
-    ],
-    "zh": [
-     "新增逐页演讲稿 — 通过工具栏的“演讲稿”或右键页面 › “写演讲稿”打开演讲稿窗口，为每页撰写演讲稿，显示字数和预计讲述时间，可拖动窗口顶部移动",
-     "演讲稿总览 — 在一个窗口中查看和编辑所有页面的演讲稿，可复制 · 保存为 TXT，点击即可跳转到该页（从演示 ▾ 菜单或演讲稿窗口打开）",
-     "手机遥控器可切换激光 · 演讲稿模式 — 演讲稿模式会以大字（可调字号）显示当前页演讲稿，并预览下一页演讲稿",
-     "按下遥控器的上一页 · 下一页 · 演示按钮时手机会振动（支持振动的设备）",
-     "导入 PPTX 时把幻灯片备注读取为演讲稿，导出 PPTX 时把演讲稿保存为幻灯片备注",
-     "保存为 PDF 时若有会丢失的内容（演讲稿 · 动画 · 切换效果 · 音频 · 页面分组 · 图层 · 页面名称 · 书签 · 注释 · 工作面板笔记），会在一个窗口中集中提示并推荐保存为 MPDF — 有动画或演讲稿时还会建议导出为 PPTX",
-     "支持演示遥控器（蓝牙翻页笔）按键 — 用 PageUp · PageDown · 方向键翻页，F5（从第一页） · Shift+F5（从当前页）开始演示，B · . 黑屏，W · , 白屏（按任意键返回）",
-     "演示工具栏新增选择工具（默认） — 使用选择工具时点击画面播放下一个动画 · 切换到下一张幻灯片，演示中创建文字 · 形状后自动回到选择工具",
-     "冬季（12 · 1 · 2 月）首次运行时默认主题为“冬季” — 若已自己选择主题则保持不变"
     ]
    }
   }
