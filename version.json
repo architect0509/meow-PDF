@@ -1,7 +1,7 @@
 {
  "name": "Meow-PDF",
- "version": "v1.3.8",
- "date": "2026.12.14",
+ "version": "v1.4.1",
+ "date": "2026.12.19",
  "site": "https://www.meow-pdf.com/",
  "download": {
   "win": "https://www.meow-pdf.com/download/windows",
@@ -10,6 +10,100 @@
   "page": "https://www.meow-pdf.com/apps"
  },
  "history": [
+  {
+   "v": "v1.4.1",
+   "d": "2026.12.19",
+   "items": {
+    "ko": [
+     "표 셀 병합 — 병합하고 가운데 맞춤 · 셀 병합 · 병합 해제, 표 편집 창을 엑셀처럼 리본(실행 · 글꼴 · 맞춤 · 셀 · 크기 · 표) · 이름 상자 · 수식 입력줄로 새로 꾸몄어요",
+     "표 편집 창에서 Ctrl+클릭으로 떨어진 여러 칸 · 행 · 열을 함께 골라 서식 · 배경을 한 번에 바꿀 수 있어요",
+     "표 칸 안의 글자 일부만 끌어 고르면 그 글자만 크기를 바꿀 수 있어요",
+     "표 테두리 편집 — 모든 · 바깥쪽 · 굵은 바깥쪽 · 안쪽 · 위 · 아래 · 왼쪽 · 오른쪽 테두리와 테두리 없음, 선 색 · 두께 · 파선 · 점선 · 이중선까지 고른 칸에만",
+     "도형 · 글자 위에 뜨는 미니 도구 막대 — 글꼴 · 크기 · 크게/작게 · 굵게 · 기울임 · 맞춤 · 형광 · 글자색을 그 자리에서 바로",
+     "직선 · 화살표는 네모 상자 대신 양 끝점을 끌어 편집하고, 가운데 노란 점을 끌면 둥글게 휘어요 (두 번 누르면 다시 곧게)",
+     "직선을 그리거나 끝점을 옮길 때 다른 선 끝에 닿으면 이어 붙고, 그 선을 옮기면 함께 따라와요",
+     "여러 개체를 고르면 하나의 개체처럼 함께 회전할 수 있어요",
+     "맞춤 · 간격 — 여러 개체를 고르면 왼쪽 · 가운데 · 오른쪽 · 위 · 중간 · 아래 맞춤과 가로 · 세로 간격 같게, 하나만 고르면 페이지 기준으로 맞춰요",
+     "선택 도구로 크기를 바꾸면 선 두께도 같은 비율로 함께 바뀌어요",
+     "글자 일부를 고른 채 옵션바의 글자 크기를 좌우로 끌면 고른 글자가 아니라 전체 크기가 바뀌던 문제 수정",
+     "다른 페이지에 붙여넣으면 지금 보이는 화면 안에 놓여요",
+     "서명 — 손으로 그리거나 이름을 손글씨 글꼴로 써서 만들고, 이 기기에 보관해 두었다가 바로 찍어요 (오늘 날짜도 함께 넣기) · 이미지 단추의 ▾ › 서명",
+     "아래쪽 페이지 패널을 올리고 내리는 게 안 될 때가 있던 문제 수정 — 크기 손잡이와 접기 단추가 겹친 곳, 낮은 창, 모바일에서 손가락이 손잡이 밖으로 나갈 때",
+     "아래쪽 페이지 패널이 좁아지면 오른쪽 단추를 아이콘과 짧은 이름이 함께 있는 넉넉한 타일로 보여 줘요",
+     "배경 그림이 있는 테마에서 페이지 패널 단추(그룹 묶기 · 페이지 추가 · 북마크 등) 글자가 잘 안 보이던 문제 — 단추 바탕을 반쯤 불투명하게",
+     "모바일 발표 리모컨을 둥근 단추 하나로 접을 수 있어요 — 어디로든 옮기고, 펼칠 때 화면 밖으로 나가면 가장자리에 붙여 다시 놓아요",
+     "모바일 최근 파일이 ‘권한 없음’이나 원본에 닿지 못해 열리지 않던 문제 — 이 기기에 보관한 사본으로 열고, 사본도 없으면 파일을 다시 골라 그 기록을 새로 채워요",
+     "PC 메인 화면은 창이 좁아져도 가운데 모양이 그대로예요 (찌그러지지 않고 양옆이 패널에 가려질 뿐)",
+     "메인 화면에서 눌러도 작동하지 않는 단추(새 레이어 · 북마크 · 레이어 방식 등)는 반투명으로 보여요"
+    ],
+    "en": [
+     "Table cell merge — Merge & Center, Merge Cells, Unmerge; the table editor now has an Excel-style ribbon (Run · Font · Alignment · Cells · Size · Table), a name box and a formula bar",
+     "In the table editor, Ctrl+click to pick several separate cells, rows or columns and change their format or background at once",
+     "Drag-select part of the text in a table cell to resize just those characters",
+     "Table borders — all, outside, thick outside, inside, top, bottom, left, right or no borders, with line color, thickness, dashed, dotted and double lines, applied only to the selected cells",
+     "A mini toolbar above shapes and text — font, size, grow/shrink, bold, italic, alignment, highlight and text color right where you work",
+     "Lines and arrows are edited by dragging their two endpoints instead of a box, and dragging the yellow middle point bends them into a curve (double-click to straighten)",
+     "When drawing a line or moving its endpoint onto the end of another line, they snap together, and the joined line follows when the other moves",
+     "Several selected objects can now be rotated together as one",
+     "Align & distribute — with several objects selected, align left, center, right, top, middle or bottom and distribute horizontally or vertically; with one object, align to the page",
+     "Resizing with the Select tool now scales the stroke width in proportion",
+     "Fixed: scrubbing the font size in the options bar with part of the text selected resized the whole text instead of the selection",
+     "Pasting onto another page now places the object inside the visible area",
+     "Signature — draw one by hand or type your name in a handwriting font, keep it on this device and stamp it in one click (optionally with today's date) · Image button ▾ › Signature",
+     "Fixed: the bottom page panel sometimes couldn't be raised or lowered — where the resize handle overlapped the collapse button, in short windows, and on mobile when the finger left the handle",
+     "When the bottom page panel gets narrow, its side buttons become roomy tiles with an icon and a short label",
+     "Fixed: page panel buttons (Group, Add page, bookmarks, etc.) were hard to read on themes with background art — the buttons now have a semi-opaque backing",
+     "The mobile presentation remote can collapse into a single round button — move it anywhere, and when expanded it snaps to the screen edge if it would go off screen",
+     "Mobile recent files that wouldn't open (no permission or original unreachable) now open from the copy kept on this device, or ask you to pick the file again and refresh that entry",
+     "On PC, the start screen keeps its center layout when the window narrows (it gets covered by panels instead of squeezing)",
+     "Buttons that do nothing on the start screen (New layer, bookmarks, layer mode, etc.) are now shown semi-transparent"
+    ],
+    "ja": [
+     "表のセル結合 — 結合して中央揃え・セル結合・結合解除。表の編集画面を Excel のようなリボン(実行・フォント・配置・セル・サイズ・表)・名前ボックス・数式バーに一新",
+     "表の編集画面で Ctrl+クリックで離れた複数のセル・行・列を選び、書式や背景をまとめて変更できます",
+     "表のセル内の文字の一部をドラッグで選ぶと、その文字だけサイズを変えられます",
+     "表の罫線編集 — 格子・外枠・太い外枠・内側・上・下・左・右の罫線と罫線なし、線の色・太さ・破線・点線・二重線まで選んだセルだけに",
+     "図形・テキストの上に出るミニツールバー — フォント・サイズ・拡大/縮小・太字・斜体・配置・蛍光ペン・文字色をその場で",
+     "直線・矢印は四角い枠ではなく両端点をドラッグして編集し、中央の黄色い点をドラッグすると曲線に(ダブルクリックでまっすぐに)",
+     "直線を描いたり端点を動かしたりして別の線の端に触れるとつながり、その線を動かすと一緒について来ます",
+     "複数のオブジェクトを選ぶと、ひとつのオブジェクトのようにまとめて回転できます",
+     "配置・間隔 — 複数のオブジェクトを選ぶと左・中央・右・上・中段・下揃えと左右・上下に整列、ひとつだけならページ基準で揃えます",
+     "選択ツールでサイズを変えると、線の太さも同じ比率で変わります",
+     "文字の一部を選んだままオプションバーの文字サイズを左右にドラッグすると、選んだ部分ではなく全体のサイズが変わっていた問題を修正",
+     "別のページに貼り付けると、今見えている画面の中に置かれます",
+     "署名 — 手書きするか名前を手書き風フォントで書いて作り、この端末に保管してすぐ押せます(今日の日付も一緒に)・画像ボタンの ▾ › 署名",
+     "下のページパネルを上げ下げできないことがあった問題を修正 — サイズ変更ハンドルと折りたたみボタンが重なる所・低いウィンドウ・モバイルで指がハンドルの外に出たとき",
+     "下のページパネルが狭くなると、右側のボタンをアイコンと短い名前つきのゆったりしたタイルで表示します",
+     "背景画像のあるテーマでページパネルのボタン(グループ化・ページ追加・ブックマークなど)の文字が見えにくかった問題を修正 — ボタンの背景を半透明に",
+     "モバイルのプレゼンリモコンを丸いボタンひとつに折りたためます — どこへでも動かせ、広げたときに画面外に出るなら端に寄せて置き直します",
+     "モバイルの最近のファイルが「権限なし」や元ファイルに届かず開けなかった問題 — この端末に保管したコピーで開き、コピーもなければファイルを選び直してその記録を更新",
+     "PC のメイン画面はウィンドウが狭くなっても中央の形がそのまま(つぶれず、両側がパネルに隠れるだけ)",
+     "メイン画面で押しても動かないボタン(新しいレイヤー・ブックマーク・レイヤー方式など)は半透明で表示"
+    ],
+    "zh": [
+     "表格合并单元格 — 合并后居中 · 合并单元格 · 取消合并;表格编辑窗口改为类似 Excel 的功能区(执行 · 字体 · 对齐 · 单元格 · 大小 · 表格)、名称框和编辑栏",
+     "在表格编辑窗口中按 Ctrl+点击可同时选择多个不相邻的单元格、行或列,一次性更改格式或背景",
+     "在表格单元格中拖选部分文字,即可只调整这些文字的大小",
+     "表格边框编辑 — 所有框线、外侧框线、粗外侧框线、内部、上、下、左、右框线和无框线,可设置线条颜色、粗细、虚线、点线、双线,只应用于所选单元格",
+     "形状和文字上方的迷你工具栏 — 字体、字号、增大/减小、加粗、倾斜、对齐、荧光笔和文字颜色就地设置",
+     "直线和箭头改为拖动两端端点编辑,拖动中间的黄色点可弯成曲线(双击恢复笔直)",
+     "绘制直线或移动端点碰到另一条线的端点时会连接在一起,移动那条线时会一起跟随",
+     "选择多个对象后可以像一个对象一样一起旋转",
+     "对齐与分布 — 选中多个对象时可左对齐、居中、右对齐、顶端、中间、底端对齐及横向/纵向等距分布;只选一个时以页面为基准对齐",
+     "用选择工具调整大小时,线条粗细也会按相同比例变化",
+     "修复:选中部分文字后左右拖动选项栏的字号,会改变全部文字而不是所选文字的问题",
+     "粘贴到其他页面时会放在当前可见区域内",
+     "签名 — 手绘或用手写字体输入姓名来创建,保存在本设备上随时一键盖上(可同时加入今天的日期)· 图片按钮 ▾ › 签名",
+     "修复底部页面面板有时无法上下调整的问题 — 调整手柄与折叠按钮重叠处、窗口较矮时、移动端手指移出手柄时",
+     "底部页面面板变窄时,右侧按钮显示为带图标和简短名称的宽松图块",
+     "修复在带背景图的主题中页面面板按钮(分组、添加页面、书签等)文字看不清的问题 — 按钮背景改为半透明",
+     "移动端演示遥控器可折叠为一个圆形按钮 — 可随意移动,展开时若超出屏幕会贴靠到边缘",
+     "移动端最近文件因“无权限”或无法访问原文件而打不开的问题 — 现在用本设备保存的副本打开,没有副本则重新选择文件并更新该记录",
+     "PC 主界面在窗口变窄时中间布局保持不变(不会被挤压,只是两侧被面板遮住)",
+     "主界面上点了也无效的按钮(新建图层、书签、图层方式等)现在显示为半透明"
+    ]
+   }
+  },
   {
    "v": "v1.3.8",
    "d": "2026.12.14",
@@ -493,72 +587,6 @@
      "녹음 파일 버튼에서 마우스가 벗어나면 재생 막대 즉시 숨김",
      "녹음 파일 버튼에 제목 표시 — 녹음을 마칠 때 또는 옵션바에서 입력",
      "도형을 고르고 바로 타자를 치거나 두 번 클릭하면 도형 안에 글자 입력 (글자 크기 · 색 조절 가능)"
-    ]
-   }
-  },
-  {
-   "v": "v1.2.6",
-   "d": "2026.11.15",
-   "items": {
-    "ko": [
-     "디지털화 정밀 인식 — 구글 렌즈처럼 줄 · 문단 단위로 정확하게 읽어요 (Google Cloud Vision · 로그인 필요 · 디지털화 ▾에서 ‘기기 안에서 인식’도 고를 수 있어요)",
-     "기기 안 인식도 개선 — 더 높은 해상도로 읽고, 한 줄의 낱말을 덜 쪼개고, 같은 문단의 줄은 한 글자 개체로 묶어요",
-     "PDF에 이미 있는 글자를 한 번 클릭하면 글자 개체로 선택돼요 — 옮기기 · 크기 · 회전, 두 번 클릭하면 고치기 (끌면 복사용 선택)",
-     "이미지 ▾의 스티커를 ‘스티커’ 하나로 — 누르면 스티커 고르기 창이 뜨고, 내 스티커를 여러 개 등록 · 삭제할 수 있어요",
-     "발표를 마칠 때 바뀐 내용: 설정 › 편집 · 저장에서 묻기 · 항상 저장하기 · 항상 저장하지 않기 — 묻는 창에도 설정 바로가기",
-     "자동 저장할 때 아래쪽 알림을 띄우지 않아요 (제목 줄의 자동 저장 표시로만)",
-     "좌측 정렬 도구 모음: 단축키 힌트를 숨기고 버튼을 살짝 크게",
-     "모바일: 글자를 입력하는 동안 옵션 창 위에 지금 쓰는 글을 크게 보여줘요 (가로 모드에서도)",
-     "모바일: 축소한 상태에서 페이지 바깥(배경)을 끌면 지금 페이지를 옮길 수 있어요",
-     "모바일: 오른쪽 패널에 레이어 탭을 다시 · 도구 더보기 › 삽입에 대본 추가",
-     "모바일: 아래 페이지 패널을 연 채 위로 쓸면 화면 전체가 밀려 올라가던 문제 해결",
-     "모바일 메인 화면: 가로 모드에서 ‘최근에 연 파일’ · ‘리모컨 연결하기’를 위 네 버튼과 같은 너비로 좌우에 나란히",
-     "앱 제목을 ‘Meow-PDF | PDF 및 발표자료 종합 편집기’로 · 메인 화면 안내를 ‘열 수 있는 파일 형식’으로"
-    ],
-    "en": [
-     "Precise digitize — reads text by line and paragraph like Google Lens (Google Cloud Vision · sign-in required · ‘On-device’ is still available under Digitize ▾)",
-     "On-device recognition improved too — reads at higher resolution, splits words in a line less, and groups lines of the same paragraph into one text object",
-     "Click existing PDF text once to select it as a text object — move · resize · rotate, double-click to edit (drag to select for copying)",
-     "The stickers under Image ▾ are now a single ‘Sticker’ — it opens a sticker picker where you can add and remove multiple custom stickers",
-     "Changes made while presenting: choose Ask · Always save · Never save in Settings › Edit · Save — the prompt also has a shortcut to the setting",
-     "Autosave no longer shows a notice at the bottom (only the autosave badge in the title bar)",
-     "Left toolbar: shortcut hints hidden and buttons slightly larger",
-     "Mobile: while typing, the text you're entering is shown large above the options bar (landscape too)",
-     "Mobile: when zoomed out, drag the background to move the current page",
-     "Mobile: the Layers tab is back in the right panel · Script added to More tools › Insert",
-     "Mobile: fixed the whole screen sliding up when swiping with the bottom page panel open",
-     "Mobile home: in landscape, ‘Recent files’ and ‘Connect remote’ sit side by side, matching the width of the four buttons above",
-     "App title is now ‘Meow-PDF | All-in-one PDF & presentation editor’ · The home screen hint now lists the file types you can open"
-    ],
-    "ja": [
-     "デジタル化の高精度認識 — Google レンズのように行・段落単位で正確に読み取ります（Google Cloud Vision・ログインが必要・デジタル化 ▾ で「端末内で認識」も選べます）",
-     "端末内認識も改善 — より高い解像度で読み、1行の単語を分割しすぎず、同じ段落の行は1つのテキストにまとめます",
-     "PDF にある文字を1回クリックするとテキストオブジェクトとして選択 — 移動・サイズ・回転、ダブルクリックで編集（ドラッグするとコピー用に選択）",
-     "画像 ▾ のステッカーを「ステッカー」1つに — 押すとステッカー選択画面が開き、自分のステッカーを複数登録・削除できます",
-     "発表中の変更: 設定 › 編集・保存で「確認する・常に保存・常に保存しない」を選択 — 確認画面にも設定へのショートカット",
-     "自動保存時に下部の通知を表示しません（タイトルバーの自動保存表示のみ）",
-     "左揃えツールバー: ショートカットのヒントを非表示にし、ボタンを少し大きく",
-     "モバイル: 文字入力中、入力中のテキストをオプションバーの上に大きく表示（横向きでも）",
-     "モバイル: 縮小した状態で背景をドラッグすると現在のページを移動できます",
-     "モバイル: 右パネルにレイヤータブを復活 · ツールのその他 › 挿入に台本を追加",
-     "モバイル: 下部のページパネルを開いたままスワイプすると画面全体が上にずれる問題を修正",
-     "モバイルのメイン画面: 横向きで「最近開いたファイル」と「リモコンを接続」を上の4つのボタンと同じ幅で左右に並べて表示",
-     "アプリのタイトルを「Meow-PDF | PDF・発表資料の総合エディター」に · メイン画面の案内を「開けるファイル形式」に"
-    ],
-    "zh": [
-     "数字化精准识别 — 像 Google 智能镜头一样按行和段落准确识别（Google Cloud Vision · 需要登录 · 也可在数字化 ▾ 中选择“在设备上识别”）",
-     "设备端识别也得到改进 — 以更高分辨率识别，减少同一行内的拆分，并将同一段落的各行合并为一个文本对象",
-     "单击 PDF 中已有的文字即可作为文本对象选中 — 可移动 · 调整大小 · 旋转，双击可编辑（拖动可选择复制）",
-     "图片 ▾ 中的贴纸合并为一个“贴纸” — 点击后打开贴纸选择窗口，可添加和删除多个自定义贴纸",
-     "演示时所做的更改：在设置 › 编辑 · 保存中选择 询问 · 始终保存 · 始终不保存 — 询问窗口中也有设置快捷方式",
-     "自动保存时不再在底部显示通知（仅在标题栏显示自动保存标记）",
-     "左侧工具栏：隐藏快捷键提示，按钮略微放大",
-     "移动端：输入文字时，在选项栏上方大字显示正在输入的内容（横屏也可）",
-     "移动端：缩小时拖动背景可移动当前页面",
-     "移动端：右侧面板恢复图层选项卡 · 更多工具 › 插入中新增讲稿",
-     "移动端：修复打开底部页面面板时上滑会使整个界面上移的问题",
-     "移动端主界面：横屏时“最近打开的文件”和“连接遥控器”左右并排，宽度与上方四个按钮一致",
-     "应用标题改为“Meow-PDF | PDF 与演示文稿综合编辑器” · 主界面提示改为“可打开的文件格式”"
     ]
    }
   }
