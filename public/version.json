@@ -1,6 +1,6 @@
 {
  "name": "Meow-PDF",
- "version": "v1.4.3",
+ "version": "v1.4.4",
  "date": "2026.12.22",
  "site": "https://www.meow-pdf.com/",
  "download": {
@@ -10,6 +10,76 @@
   "page": "https://www.meow-pdf.com/apps"
  },
  "history": [
+  {
+   "v": "v1.4.4",
+   "d": "2026.12.22",
+   "items": {
+    "ko": [
+     "모바일에서 헤더 아래에 탭 목록 — 메인 · 문서 · 병합문서 탭이 한 줄로 보이고, 많아지면 좌우로 끌어 넘겨요. 누르면 그 탭으로, ✕로 닫기, 지금 탭은 늘 보이게 (세로 · 가로 화면 모두). 탭 줄 맨 오른쪽 ⌃로 접으면 도구 모음 맨 오른쪽의 탭 수 버튼으로 다시 펴요 (도구 더보기 •••는 텍스트 도구 바로 오른쪽으로)",
+     "모바일 북마크 필터 — 아래 페이지 줄 맨 앞의 작은 ‘북마크’ 알약을 누르면 ‘북마크한 페이지만 보기’ · ‘북마크만 새 PDF로’ 두 가지를 고르는 드롭다운",
+     "북마크한 페이지만 모아 새 PDF로 — 북마크 메뉴 · 페이지 우클릭 · 모바일 페이지 줄의 북마크 버튼 · 명령어(bmpdf)에서 ‘북마크만 새 PDF로’를 누르면 ‘원래 이름 - 북마크.pdf’가 새 탭으로 열려요 (그리기 · 글자 · 링크 · 음성도 함께)",
+     "북마크 드롭다운 새 모양 — 머리말과 개수 배지, 쪽 번호 칩이 달린 목록(지금 페이지 표시 · 긴 제목은 말줄임 · 마우스를 올리면 ✕로 바로 해제), 북마크가 없을 때 안내, 아이콘과 B 단축키 · 켜짐/꺼짐 스위치가 달린 동작 묶음 (위 · 아래 화살표와 Esc로도 조작)",
+     "모바일 하단 페이지 바 띄우기 — 바 오른쪽 버튼으로 떼어 내면 작고 반투명한 알약(페이지 목록 · ‹ 쪽 › · 다시 붙이기)으로 떠서 페이지가 아래 끝까지 넓게 보여요. 끌어서 옮기고, 가만히 두면 흐려졌다가 스크롤하거나 누르면 다시 또렷하게 (이 기기에 기억)",
+     "모바일 가로 화면에서는 노치(카메라) 여백을 위쪽 대신 노치가 있는 왼쪽 / 오른쪽에 — 기기 방향으로 판단해 세로 화면에서 키보드가 올라와도 여백이 바뀌지 않고, 떠 있는 버튼도 노치를 피해요",
+     "보기 화면 스크롤바와 패널 여는 손잡이가 겹치던 문제 수정 — 모바일 우측 패널 손잡이와 PC 좌우 패널 접기 · 펼치기 손잡이가 스크롤바 옆으로 비켜요",
+     "화면이 작거나 브라우저를 축소했을 때 글자가 너무 작아 안 보이던 곳 수정 — 도구 단축키 숫자 · 저장 형식 표시 · 모바일 아래 메뉴 이름 · 새 기능 · 프리미엄 표시 · 테마 스토어 배지 · 글자 도구 작은 표시를 한 단계 키우고, 축소해서 볼 때는 도구 이름 · 탭 이름 · 메뉴 글자를 더 크게",
+     "‘드림코어 수영장’ 테마 이름을 ‘백룸 수영장’으로 변경 — 화면과 이미 적용한 설정은 그대로",
+     "지난 탭 다시 열기 · 순서 정하기 같은 창이 낮은 화면(가로 휴대폰 · 낮은 창)에서 아래 버튼이 가려지던 문제 수정 — 창이 화면보다 커지지 않고, 제목과 버튼은 그대로 둔 채 목록만 스크롤돼요",
+     "여러 파일을 한꺼번에 열 때(지난 탭 다시 열기 · 여러 파일 고르기 · 여러 파일 끌어 놓기) 모바일 ‘어떻게 열까요?’는 한 번만 — 고른 방식(보기 · 간편 수정 · 기본)이 모든 파일에 똑같이 적용돼요",
+     "띄운 페이지 바를 끌어서 옮기기가 잘 되도록 — 왼쪽 손잡이(점 여섯 개)나 쪽 번호 부분을 잡고 마우스 · 손가락으로 끌면 화면 안에서만 움직이고, 아래 가운데 근처에 놓으면 제자리로 붙어요. 놓은 자리는 기억하고 화면을 돌리거나 크기가 바뀌어도 화면 안으로 다시 맞춰요",
+     "전체 페이지 관리 — 여러 장을 고른 뒤 한 장을 살짝 끌어도 선택이 풀리지 않고, 빈 곳에서 끌면 네모 안의 페이지를 모두 선택(Ctrl/Shift를 누르면 더하기 · 가장자리에서 저절로 스크롤), 완료 옆 ‘취소’(Esc)로 이번에 바꾼 삭제 · 순서 · 회전 · 이름 · 그룹을 모두 되돌리고 닫기",
+     "‘북마크한 페이지만 보기’를 탭마다 따로 — 한 탭에서 켜거나 꺼도 다른 탭은 그대로이고, 탭을 오가면 그 탭의 설정으로 돌아와요. 새 탭은 모든 페이지부터 보여요"
+    ],
+    "en": [
+     "Mobile now shows the tab list under the header — main, document and merged-document tabs sit in one row; drag left or right when there are many. Tap to switch, ✕ to close, and the current tab always stays in view (portrait and landscape). Fold it with ⌃ at the right end of the tab row and unfold it with the tab-count button at the right end of the toolbar (the ••• more-tools button now sits right after the text tool)",
+     "Mobile bookmark filter — tap the small ‘Bookmark’ pill at the start of the page strip for a dropdown with ‘Show bookmarked pages only’ and ‘Bookmarks to new PDF’",
+     "Collect only the bookmarked pages into a new PDF — choose ‘Bookmarks to new PDF’ from the bookmark menu, the page right-click menu, the mobile page-strip bookmark button or the console (bmpdf) and ‘Original name - Bookmarks.pdf’ opens in a new tab (drawings, text, links and audio included)",
+     "A new look for the bookmark dropdown — a header with a count badge, a list with page-number chips (current page marked, long titles shortened, ✕ on hover to remove), an empty-state hint, and grouped actions with icons, the B shortcut and an on/off switch (arrow keys and Esc work too)",
+     "Float the mobile page bar — detach it with the button on its right and it becomes a small translucent pill (page list · ‹ page › · dock back) so the page fills the screen to the bottom. Drag it around; it fades when idle and comes back when you scroll or tap (remembered on this device)",
+     "In mobile landscape the notch (camera) margin moves from the top to the left or right side where the notch is — based on the device orientation, so it no longer changes when the keyboard opens in portrait, and floating buttons avoid the notch too",
+     "Fixed the viewer scrollbar overlapping the panel handles — the mobile right-panel handle and the PC side-panel fold/unfold handles now sit beside the scrollbar",
+     "Fixed text that was too small to read on small screens or when the browser was zoomed out — tool shortcut numbers, the save-format label, mobile bottom menu names, new/premium tags, theme store badges and small text-tool marks are one step larger, and tool names, tab names and menu text get bigger still when zoomed out",
+     "Renamed the ‘Dreamcore Pool’ theme to ‘Backrooms Pool’ — the look and any setting you already applied stay the same",
+     "Fixed dialogs such as Reopen last tabs and file order hiding their buttons on short screens (landscape phones, short windows) — dialogs never grow past the screen; the title and buttons stay put and only the list scrolls",
+     "Opening several files at once (Reopen last tabs, picking or dropping several files) asks the mobile “How should it open?” question only once — the chosen mode (View, Quick edit, Standard) applies to every file",
+     "Dragging the floating page bar now works reliably — grab the grip (six dots) on its left or the page number and drag with a mouse or finger; it stays inside the screen and snaps back near the bottom centre. Its spot is remembered and kept on screen when you rotate or resize",
+     "Manage all pages — a slight drag on one of several selected pages no longer clears the selection; drag on empty space to select every page inside the box (hold Ctrl/Shift to add, auto-scrolls at the edges); “Cancel” (Esc) next to Done undoes this session’s deletions, reordering, rotation, names and groups and closes",
+     "“Show bookmarked pages only” is now per tab — turning it on or off in one tab leaves other tabs alone, and each tab keeps its own setting when you switch. New tabs start by showing all pages"
+    ],
+    "ja": [
+     "モバイルでヘッダーの下にタブ一覧 — メイン・文書・結合文書のタブが一列に並び、多いときは左右にドラッグ。タップで切り替え、✕で閉じる、今のタブは常に見える位置に(縦・横画面とも)。タブ列右端の ⌃ で折りたたみ、ツールバー右端のタブ数ボタンで再び展開(ツールの「•••」はテキストツールのすぐ右へ)",
+     "モバイルのブックマークフィルター — 下のページ列の先頭にある小さな「ブックマーク」ボタンをタップすると「ブックマークしたページだけ表示」「ブックマークだけ新しいPDFに」を選べるドロップダウン",
+     "ブックマークしたページだけを新しいPDFに — ブックマークメニュー・ページの右クリック・モバイルのページ列のブックマークボタン・コンソール(bmpdf)で「ブックマークだけ新しいPDFに」を選ぶと「元の名前 - ブックマーク.pdf」が新しいタブで開きます(描画・文字・リンク・音声も一緒に)",
+     "ブックマークのドロップダウンを新デザインに — 件数バッジ付きの見出し、ページ番号チップ付きの一覧(今のページを表示・長いタイトルは省略・ホバーで ✕ からすぐ解除)、ブックマークがないときの案内、アイコンと B ショートカット・オン/オフスイッチ付きの操作(上下矢印キーと Esc でも操作可)",
+     "モバイル下部のページバーを浮かせる — バー右のボタンで切り離すと小さな半透明のボタン群(ページ一覧・‹ ページ ›・元に戻す)になり、ページを下端まで広く表示。ドラッグで移動でき、しばらく触らないと薄くなり、スクロールやタップで元通り(この端末に保存)",
+     "モバイルの横画面ではノッチ(カメラ)の余白を上ではなくノッチのある左 / 右に — 端末の向きで判断するので縦画面でキーボードが出ても余白が変わらず、浮いているボタンもノッチを避けます",
+     "表示画面のスクロールバーとパネルを開くつまみが重なる問題を修正 — モバイルの右パネルのつまみと PC の左右パネル開閉つまみがスクロールバーの横に移動",
+     "画面が小さいときやブラウザを縮小したときに文字が小さすぎて読めなかった箇所を修正 — ツールのショートカット番号・保存形式の表示・モバイル下部メニュー名・新機能/プレミアム表示・テーマストアのバッジ・文字ツールの小さな表示を一段大きくし、縮小表示ではツール名・タブ名・メニューの文字をさらに大きく",
+     "「ドリームコア・プール」テーマの名前を「バックルーム・プール」に変更 — 見た目と適用済みの設定はそのまま",
+     "「前回のタブを再度開く」や並べ替えなどのダイアログで、低い画面(横向きのスマホ · 低いウィンドウ)だと下のボタンが隠れていた問題を修正 — ダイアログは画面より大きくならず、タイトルとボタンはそのままでリストだけがスクロールします",
+     "複数のファイルを一度に開くとき(前回のタブを再度開く · 複数ファイルの選択 · 複数ファイルのドロップ)、モバイルの「どう開きますか?」は一度だけ — 選んだ方式(表示 · 簡易編集 · 標準)がすべてのファイルに適用されます",
+     "浮かせたページバーをドラッグで移動しやすく — 左のつまみ(6つの点)やページ番号の部分をつかんでマウス · 指でドラッグすると画面内だけで動き、下中央の近くに置くと元の位置に吸着します。置いた位置は記憶し、画面の回転やサイズ変更でも画面内に収めます",
+     "ページ一括管理 — 複数選んだあと1枚を少しドラッグしても選択が解除されず、空いている所からドラッグすると枠内のページをすべて選択(Ctrl/Shiftで追加 · 端で自動スクロール)、「完了」の隣の「キャンセル」(Esc)で今回の削除 · 並べ替え · 回転 · 名前 · グループをすべて元に戻して閉じます",
+     "「ブックマークしたページだけ表示」をタブごとに — 1つのタブでオン · オフしても他のタブはそのままで、タブを切り替えるとそのタブの設定に戻ります。新しいタブはすべてのページから表示します"
+    ],
+    "zh": [
+     "移动端在页眉下方显示标签列表 — 主页、文档和合并文档标签排成一行，标签多时左右拖动。点按切换，✕ 关闭，当前标签始终可见(竖屏和横屏)。用标签栏最右侧的 ⌃ 折叠，再用工具栏最右侧的标签数按钮展开(“•••”更多工具移到文字工具右侧)",
+     "移动端书签筛选 — 点按下方页面栏开头的小“书签”按钮，可在下拉菜单中选择“仅显示书签页面”和“仅书签生成新 PDF”",
+     "只将书签页面合成新的 PDF — 在书签菜单、页面右键菜单、移动端页面栏的书签按钮或控制台(bmpdf)中选择“仅书签生成新 PDF”，“原名称 - 书签.pdf”会在新标签中打开(绘图、文字、链接和语音一并保留)",
+     "书签下拉菜单换新外观 — 带数量徽章的标题、带页码标签的列表(标出当前页、长标题省略、悬停时可用 ✕ 直接取消)、无书签时的提示，以及带图标、B 快捷键和开关的操作区(也可用上下方向键和 Esc 操作)",
+     "让移动端底部页面栏浮动 — 用栏右侧的按钮分离后变成小巧的半透明胶囊(页面列表 · ‹ 页码 › · 重新停靠)，页面可一直显示到底部。可拖动位置，闲置时变淡，滚动或点按时恢复(在此设备上记住)",
+     "移动端横屏时，刘海(摄像头)留白从顶部改到刘海所在的左侧 / 右侧 — 按设备方向判断，竖屏弹出键盘时留白不再变化，浮动按钮也会避开刘海",
+     "修复了查看区滚动条与面板展开把手重叠的问题 — 移动端右侧面板把手和 PC 左右面板折叠/展开把手会让到滚动条旁边",
+     "修复了屏幕较小或浏览器缩小时文字太小看不清的问题 — 工具快捷键数字、保存格式标识、移动端底部菜单名称、新功能/高级标识、主题商店徽章和文字工具的小标记都放大一级，缩小浏览时工具名称、标签名称和菜单文字会更大",
+     "“梦核泳池”主题更名为“后室泳池” — 外观和已应用的设置保持不变",
+     "修复「重新打开上次的标签页」、排序等对话框在较矮的屏幕(横屏手机 · 较矮的窗口)上底部按钮被遮住的问题 — 对话框不再超出屏幕,标题和按钮保持不动,只有列表滚动",
+     "一次打开多个文件时(重新打开上次的标签页 · 选择多个文件 · 拖放多个文件),移动端的「要怎么打开?」只问一次 — 选择的方式(查看 · 简易编辑 · 标准)会应用到所有文件",
+     "浮动页面栏现在可以顺畅拖动 — 抓住左侧手柄(六个点)或页码部分用鼠标 · 手指拖动,只会在屏幕内移动,放在底部中间附近会吸附回原位。会记住放置的位置,旋转屏幕或改变大小时也会重新收回屏幕内",
+     "全部页面管理 — 选中多页后轻轻拖动其中一页也不会取消选择;从空白处拖动可选中框内的所有页面(按住 Ctrl/Shift 追加 · 到边缘自动滚动);「完成」旁的「取消」(Esc)会撤销本次的删除 · 排序 · 旋转 · 名称 · 分组并关闭",
+     "「只显示已加书签的页面」改为按标签页分别设置 — 在一个标签页中开关不会影响其他标签页,切换时会恢复该标签页自己的设置。新标签页默认显示所有页面"
+    ]
+   }
+  },
   {
    "v": "v1.4.3",
    "d": "2026.12.22",
@@ -553,56 +623,6 @@
      "新文本框的默认宽度更短 · Word 版式中像 Word 一样隐藏输入框边框和移动 · 删除按钮",
      "标题栏的当前页 / 总页数更小 · 时钟移到标题栏中央 · 右侧工作面板默认更宽",
      "注册时新增服务条款 · 个人信息收集 · 使用同意步骤"
-    ]
-   }
-  },
-  {
-   "v": "v1.3.2",
-   "d": "2026.11.20",
-   "items": {
-    "ko": [
-     "녹음 → 텍스트 변환 — 녹음 파일을 고르고 옵션바의 ‘텍스트 변환’을 누르면 마침표마다 줄을 바꾼 글로 멀티작업 새 탭에 열려요 (바로 고칠 수 있고, 변환할 때마다 새 탭)",
-     "변환한 텍스트를 녹음 파일 버튼에 함께 저장 · 삭제 — ‘변환 텍스트 ▾’에서 내용 열기(멀티작업 새 탭으로 열고 포커스) · 삭제 · 인식 언어, MPDF로 저장하면 함께 저장되고 불러올 때 함께 불러와요",
-     "설정 › 화면 배치 › 화면 모드 — 자동 · PC 화면 · 모바일 화면 (휴대폰에서 PC 화면으로, PC에서 모바일 화면으로 볼 수 있어요)",
-     "이미지를 끌어 도형 위에 놓으면 도형 모양으로 넣기(마스크) — 페이지의 이미지를 도형 위에서 잠깐 멈췄다 놓거나, 밖에서 이미지 파일을 끌어 놓아도 돼요 (Alt: 그냥 옮기기 · Ctrl+Z로 되돌리기)",
-     "페이지 맨 위 고정 — 페이지 패널에서 우클릭 › ‘맨 위에 고정’, 고정한 페이지는 늘 페이지 패널 맨 위에 보여요 (문서의 페이지 순서 · 번호는 그대로)",
-     "편집기를 열 때 · 테마를 바꿀 때 · 파일을 불러오는 동안 고양이 로딩 화면이 부드럽게 나타나고 사라져요",
-     "문서를 끝까지 스크롤하면 그 페이지 맨 위로 다시 올라가던 문제 해결 · ‘페이지에 맞춤’은 페이지를 화면 가운데에 맞춰요",
-     "전체 페이지 관리: 다른 페이지를 누르면 함께 선택되고, 고른 페이지를 다시 누르면 선택 취소",
-     "새 글상자의 기본 가로 길이를 절반으로 · ‘PDF 전체에서 찾기’ 입력칸을 더 좁고 작게 · 화면 캡처 · 카메라 사진 크기를 줄임"
-    ],
-    "en": [
-     "Recording → text — select a recording and press ‘Convert to text’ in the option bar; the text opens in a new Multitask tab with a line break after every sentence (editable right away, a new tab for each conversion)",
-     "Save converted text with the recording button and delete it — open (in a focused new Multitask tab), delete or pick the language from ‘Converted text ▾’; saved in MPDF and loaded back with it",
-     "Settings › Layout › Screen mode — Auto · PC screen · Mobile screen (use the PC screen on a phone, or the mobile screen on a PC)",
-     "Drag an image onto a shape to put it inside the shape (mask) — pause over the shape and drop, or drop an image file from outside (Alt: just move · Ctrl+Z to undo)",
-     "Pin pages to the top — right-click in the page panel › ‘Pin to top’; pinned pages always stay at the top of the page panel (document order and numbers stay the same)",
-     "A cat loading screen now fades in and out smoothly when the editor opens, when you change themes and while files load",
-     "Fixed scrolling to the end jumping back to the top of the page · ‘Fit page’ now centers the page on screen",
-     "Page manager: clicking another page adds it to the selection; clicking a selected page again deselects it",
-     "New text boxes start at half the width · the ‘Search whole PDF’ box is narrower and smaller · screen captures and camera photos are smaller"
-    ],
-    "ja": [
-     "録音 → テキスト変換 — 録音ファイルを選んでオプションバーの「テキスト変換」を押すと、文ごとに改行したテキストがマルチタスクの新しいタブで開きます（すぐ編集でき、変換するたびに新しいタブ）",
-     "変換したテキストを録音ボタンに一緒に保存 · 削除 — 「変換テキスト ▾」から内容を開く（マルチタスクの新しいタブにフォーカス）· 削除 · 認識言語、MPDFに保存すると一緒に保存され、読み込み時も一緒に読み込まれます",
-     "設定 › 画面配置 › 画面モード — 自動 · PC画面 · モバイル画面（スマホでPC画面、PCでモバイル画面にできます）",
-     "画像を図形の上にドラッグすると図形の形で入れる（マスク）— 図形の上で少し止めてドロップ、または外から画像ファイルをドロップ（Alt: そのまま移動 · Ctrl+Zで元に戻す）",
-     "ページを先頭に固定 — ページパネルで右クリック ›「先頭に固定」、固定したページは常にページパネルの一番上に表示（文書のページ順 · 番号はそのまま）",
-     "エディターを開くとき · テーマを変えるとき · ファイル読み込み中に、猫のローディング画面がなめらかに表示されます",
-     "最後までスクロールするとそのページの先頭に戻ってしまう問題を修正 ·「ページに合わせる」はページを画面中央に",
-     "全ページ管理: 別のページを押すと一緒に選択、選択したページをもう一度押すと選択解除",
-     "新しいテキストボックスの既定の幅を半分に ·「PDF全体から検索」の入力欄を細く小さく · 画面キャプチャとカメラ写真のサイズを縮小"
-    ],
-    "zh": [
-     "录音 → 文字转换 — 选中录音并点击选项栏的“转为文字”，按句号换行的文字会在多任务的新标签中打开（可直接编辑，每次转换都开新标签）",
-     "转换后的文字可随录音按钮一起保存 · 删除 — 在“转换文字 ▾”中打开内容（在多任务新标签中打开并聚焦）· 删除 · 识别语言，保存为 MPDF 时一并保存，打开时一并载入",
-     "设置 › 界面布局 › 界面模式 — 自动 · 电脑界面 · 手机界面（手机上可用电脑界面，电脑上可用手机界面）",
-     "把图片拖到形状上即可按形状放入（蒙版）— 在形状上稍停后放下，或从外部拖入图片文件（Alt：仅移动 · Ctrl+Z 撤销）",
-     "页面置顶 — 在页面面板右键 ›“置顶”，置顶的页面始终显示在页面面板最上方（文档的页面顺序 · 页码不变）",
-     "打开编辑器 · 切换主题 · 载入文件时，猫咪加载画面会平滑地出现和消失",
-     "修复滚动到底部后跳回该页顶部的问题 ·“适合页面”改为将页面置于屏幕中央",
-     "全部页面管理：点击其他页面会一起选中，再次点击已选页面则取消选择",
-     "新文本框的默认宽度减半 ·“在整个 PDF 中查找”输入框更窄更小 · 屏幕截图和相机照片尺寸缩小"
     ]
    }
   }
